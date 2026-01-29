@@ -1,0 +1,32 @@
+MaxIT=200000,Nx=320,Nx_G=639,Nx_extend=330
+chi=0.0000e+00,Nm=140
+fc_m= 1.000e+00,fc_M= 1.000e+00,delt_fc= 5.000e-02
+fc= 1.000e+00,Z_polym=-1.000e+00,Chg_surf= 0.000e+00
+L_Deby_P=5.5644e+00,L_Deby_S=5.5644e+00,L_Bjer_S=7.1130e-01
+H0=2.2422e+00,V_p=1.2740e+02,dens_graft=1.7600e-02
+lx=8.0000e+01,Nx=320,dx=2.5000e-01
+Ns0=600,ds0=2.3333e-01
+b0=7.0000e-01,v0=9.1000e-01
+bulk ionic strength=  3.00e-03
+c0_plus=3.0000e-06,c0_plus_2nd=2.9820e-03,c0_minus=2.9910e-03
+Z_plus=  3.00e+00,Z_plus_2nd=  1.00e+00,Z_minus= -1.00e+00,Z_polym= -1.00e+00
+a_plus= 4.000e-01,a_plus_2nd= 2.500e-01,a_minus= 2.000e-01,a_polym= 2.500e-01
+v_plus= 0.000e+00,v_plus_2nd= 0.000e+00,v_minus= 0.000e+00
+v_plus_ratio= 0.000e+00,v_plus_2nd_ratio= 0.000e+00,v_minus_ratio= 0.000e+00
+eps_r_P=8.0000e+01,eps_r_S=8.0000e+01,eps_r_W=8.0000e+01
+eps_P=1.1188e-01,eps_S=1.1188e-01
+phB_bulk=1.00000e+00
+miu_s=-1.000e+00,zs=3.6787944e-01
+A_r= 2.300e-16
+wopt= 2.000e-03,wcmp= 5.000e+00,wcmp_2nd= 0.000e+00
+Sm1=1.0000e-06,Sm2=1.0000e-09
+wopt_PB=1.0000e-02,Sm_PB=1.0000e-10,MaxIT_PB=1
+PB_step=1
+kappa_bulk=1.7971e-01,u2_plus=7.4570e+00,u2_plus_2nd=1.3613e+00,u2_minus=1.7169e+00
+eps_r_W=8.0000e+01,Delta_image=0.0000e+00
+wopt_u= 1.000e-03,G_k_max=  1.00e+04,G_Nk=52,Step_u_L=400
+i_cut=0,rx_cut=  5.00e-02,pot_elec_cut=4.0000e-01,wcmp_FixPsi=1.0000e-02
+rcut_Gauss= 2.500e+00
+Read W initial
+with self energy
+PB_Linearized
